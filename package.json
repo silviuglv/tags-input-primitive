@@ -1,0 +1,43 @@
+{
+  "name": "tags-input",
+  "version": "1.0.0",
+  "description": "Tags input primitive, using radix-ui internals",
+  "main": "index.js",
+  "scripts": {
+    "test": "turbo run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/silviuglv/tags-input-primitive.git"
+  },
+  "keywords": [
+    "input",
+    "forms",
+    "radix-ui",
+    "tags",
+    "array"
+  ],
+  "packageManager": "^npm@10.2.0",
+  "author": "Silviu Glavan <silviuglv@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/silviuglv/tags-input-primitive/issues"
+  },
+  "homepage": "https://github.com/silviuglv/tags-input-primitive#readme",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@types/node": "^25.0.2",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-turbo": "^2.6.3",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.49.0"
+  },
+  "dependencies": {
+    "vitest": "^4.0.15"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "tags-input-primitive",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "author": "Silviu Glavan <silviuglv@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/silviuglv/tags-input-primitive/issues"
+  },
+  "homepage": "https://github.com/silviuglv/tags-input-primitive#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/silviuglv/tags-input-primitive.git"
+  },
+  "keywords": [
+    "input",
+    "forms",
+    "radix-ui",
+    "tags",
+    "array"
+  ],
+  "peerDependencies": {
+    "radix-ui": "^1.4",
+    "react": "^19.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7"
+  }
+}
